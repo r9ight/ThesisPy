@@ -1,0 +1,28 @@
+Title: RTSP Connection Failed
+Timestamp: 2026-03-28 15:54:48
+
+Summary:
+Could not open the RTSP stream.
+
+Context:
+RTSP URL: rtsp://10.11.76.152:8554/stream
+
+Exception:
+ConnectionError: The RTSP stream did not return a readable frame. Verify the URL, credentials, and camera RTSP support.
+
+Traceback:
+Traceback (most recent call last):
+  File "C:\Users\Ryan Somostrada\Desktop\ThesisPy\multi_camera_runtime.py", line 2174, in connect_manual_rtsp
+    cap, frame, resolved_rtsp = self.run_activity_task(
+                                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ryan Somostrada\Desktop\ThesisPy\multi_camera_runtime.py", line 1208, in run_activity_task
+    raise result["error"]
+  File "C:\Users\Ryan Somostrada\Desktop\ThesisPy\multi_camera_runtime.py", line 1153, in target
+    value = worker(logger)
+            ^^^^^^^^^^^^^^
+  File "C:\Users\Ryan Somostrada\Desktop\ThesisPy\multi_camera_runtime.py", line 2178, in <lambda>
+    lambda logger: self.connect_direct_rtsp(rtsp_url, logger),
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ryan Somostrada\Desktop\ThesisPy\configurator.py", line 1017, in connect_direct_rtsp
+    raise ConnectionError("The RTSP stream did not return a readable frame. Verify the URL, credentials, and camera RTSP support.")
+ConnectionError: The RTSP stream did not return a readable frame. Verify the URL, credentials, and camera RTSP support.
